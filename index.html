@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Meet the Gensyn Team • gensynai</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Meet the amazing team at gensynai — founders, engineers, researchers, and operations." />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1 class="hero-title">Let’s meet the amazing team at <span class="accent">gensynai</span></h1>
+      <p class="hero-mission">
+        <span id="mission-anim" aria-hidden="true"></span>
+      </p>
+      <div class="controls">
+        <input id="search" type="search" placeholder="Search by name or role..." aria-label="Search team members" />
+        <div class="filters" role="tablist" aria-label="Filter by role">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="Founder">Founder</button>
+          <button class="filter-btn" data-filter="Engineering">Engineering</button>
+          <button class="filter-btn" data-filter="Research">Research</button>
+          <button class="filter-btn" data-filter="Marketing">Marketing</button>
+          <button class="filter-btn" data-filter="Operations">Operations</button>
+        </div>
+      </div>
+      <small class="hint">Click a card to view the full bio • Use search or filters to narrow results</small>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="team-grid" class="grid" aria-live="polite"></section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel" role="document" aria-labelledby="modal-title">
+      <button id="close-modal" class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-content">
+        <img id="modal-img" class="modal-avatar" alt="" />
+        <div class="modal-body">
+          <h2 id="modal-title"></h2>
+          <p id="modal-role" class="muted"></p>
+          <div id="modal-bio" class="bio"></div>
+          <div id="modal-links" class="socials"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Gensyn • Decentralizing & democratizing AI compute • © <span id="year"></span></p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
